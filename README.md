@@ -2,7 +2,7 @@
 
 > A curated list of the protocols, SDKs, payment providers, open source implementations, research and current developments behind agentic commerce: AI agents that discover, compare and buy on behalf of people and businesses ([what is agentic commerce?](https://www.agentic-commerce.sh/en/guides/what-is-agentic-commerce/)). Updated daily. Vendor-neutral: it covers protocols, payments, agents, research and standards, not shop systems.
 
-Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-11-09**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-11-27**.
+Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-11-09**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-11-30**.
 
 ## Contents
 
@@ -272,6 +272,8 @@ Where the open standards behind agentic commerce are developed.
 
 Announcements from the last weeks, each with the original source and a short analysis for merchants.
 
+- **2026-11-30** · [Shopware’s UCP checkout now runs the payment when an agent completes an order](https://github.com/shopware/agentic-commerce/pull/388) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-ucp-checkout-agentenzahlung/)
+- **2026-11-29** · [AWS AgentCore payments: checkout for merchant agents with Stripe, PayPal and Amazon Pay](https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/) · [Analysis](https://www.agentic-commerce.sh/en/news/aws-agentcore-payments-checkout-haendleragenten/)
 - **2026-11-27** · [TrueLayer and Papa John’s: An AI agent pays for pizza straight from a bank account](https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/) · [Analysis](https://www.agentic-commerce.sh/en/news/truelayer-pay-by-bank-pizza/)
 - **2026-11-27** · [mobilezone Mia takes phone shoppers from advice to checkout in chat](https://www.mobilezoneholding.ch/de/investoren/medienmitteilungen.html?rss=Premiere+im+Schweizer+Smartphone-+und+Mobilfunkmarkt%3A+mobilezone+erm%C3%B6glicht+Beratung%2C+Bestellung+und+Bezahlung+direkt+im+Chat) · [Analysis](https://www.agentic-commerce.sh/en/news/mobilezone-mia-chat-checkout/)
 - **2026-11-26** · [Mastercard and Debia plan agent shopping pilots through to pickup](https://www.prnewswire.com/apac/news-releases/debia-and-mastercard-sign-mou-to-advance-agentic-commerce-302950485.html) · [Analysis](https://www.agentic-commerce.sh/en/news/mastercard-debia-agent-pay-piloten/)
