@@ -2,7 +2,7 @@
 
 > A curated list of the protocols, SDKs, payment providers, open source implementations, research and current developments behind agentic commerce: AI agents that discover, compare and buy on behalf of people and businesses ([what is agentic commerce?](https://www.agentic-commerce.sh/en/guides/what-is-agentic-commerce/)). Updated daily. Vendor-neutral: it covers protocols, payments, agents, research and standards, not shop systems.
 
-Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-11-09**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-01**.
+Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-11-09**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-02**.
 
 ## Contents
 
@@ -272,6 +272,8 @@ Where the open standards behind agentic commerce are developed.
 
 Announcements from the last weeks, each with the original source and a short analysis for merchants.
 
+- **2026-12-02** · [Shopware prepares Agentic Commerce 1.5.0, the first version without the beta label](https://github.com/shopware/agentic-commerce/pull/406) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-agentic-commerce-1-5-0-ohne-beta/)
+- **2026-12-02** · [Shopware starts moving its Agentic Commerce extension to UCP PHP SDK v1](https://github.com/shopware/agentic-commerce/pull/399) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-ucp-php-sdk-v1-umstieg/)
 - **2026-12-01** · [Cyber Monday 2026: AI visits earned twice as much per visit](https://business.adobe.com/resources/holiday-shopping-report.html) · [Analysis](https://www.agentic-commerce.sh/en/news/cyber-monday-2026-ki-besuche-umsatz/)
 - **2026-12-01** · [Cloudflare Radar: Personal agents browse a lot and rarely reach the cart](https://radar.cloudflare.com/bfcm/2026) · [Analysis](https://www.agentic-commerce.sh/en/news/cloudflare-radar-persoenliche-agenten-black-friday/)
 - **2026-11-30** · [Shopware’s UCP checkout now runs the payment when an agent completes an order](https://github.com/shopware/agentic-commerce/pull/388) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-ucp-checkout-agentenzahlung/)
