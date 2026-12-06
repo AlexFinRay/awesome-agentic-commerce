@@ -248,6 +248,7 @@ Studies and measurements with a public source. More figures with dates in [agent
 - [Forter · AI agent order data](https://www.forter.com/blog/ai-agent-order-data/) - What early agent orders show about checkout and fraud. [Analysis](https://www.agentic-commerce.sh/en/news/forter-orders/)
 - [DHL eCommerce · AI price comparison survey](https://group.dhl.com/en/media-relations/press-releases/2026/nearly-nine-in-ten-shoppers-use-or-plan-to-use-ai-to-find-the-best-price.html) - Nearly nine in ten shoppers use or plan to use AI to find the best price. [Analysis](https://www.agentic-commerce.sh/en/news/black-friday-2026-ki-preisvergleich/)
 - [Gartner · CMOs and brand information in AI](https://www.gartner.com/en/newsroom/press-releases/2026-11-09-gartner-survey-finds-42-percent-of-cmos-are-monitoring-brand-misinformation-in-ai-generated-content) - How marketing teams monitor what AI says about their brand. [Analysis](https://www.agentic-commerce.sh/en/news/gartner-ki-markeninformationen/)
+- [Finray · AgentRadar](https://finray.tech/agent-radar/) - 931 payment and finance MCP servers mapped by category, with dated weekly npm and PyPI downloads per matched server package and for the x402 packages. [Source data](https://finray.tech/agent-radar/sources.json)
 
 ## Tools for merchants
 
